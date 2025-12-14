@@ -1,0 +1,639 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>Home | AI Coral</title><meta name="author" content="Coco Lab"><meta name="copyright" content="Coco Lab"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="📢📢📢 News: Our latest work CoralVQA is now released! A large-scale dataset for coral reef image understanding.  📢📢📢 News: Code and Dataset are available on HuggingFace.  📢📢📢 News: CR-Cross">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Home">
+<meta property="og:url" content="https://lip126297-source.github.io/aicoral.github.io/index.html">
+<meta property="og:site_name" content="AI Coral">
+<meta property="og:description" content="📢📢📢 News: Our latest work CoralVQA is now released! A large-scale dataset for coral reef image understanding.  📢📢📢 News: Code and Dataset are available on HuggingFace.  📢📢📢 News: CR-Cross">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://lip126297-source.github.io/aicoral.github.io/img/butterfly-icon.png">
+<meta property="article:published_time" content="2023-12-31T16:00:00.000Z">
+<meta property="article:modified_time" content="2025-12-14T13:01:04.892Z">
+<meta property="article:author" content="Coco Lab">
+<meta property="article:tag" content="AI, Coral, Deep Learning, Marine Science">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://lip126297-source.github.io/aicoral.github.io/img/butterfly-icon.png"><script type="application/ld+json"></script><link rel="shortcut icon" href="/aicoral.github.io/img/favicon.png"><link rel="canonical" href="https://lip126297-source.github.io/aicoral.github.io/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/aicoral.github.io/css/index.css?v=5.5.2"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        if (!ttl) return
+        const expiry = Date.now() + ttl * 86400000
+        localStorage.setItem(key, JSON.stringify({ value, expiry }))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return undefined
+        const { value, expiry } = JSON.parse(itemStr)
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return value
+      }
+    }
+
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
+        script.onload = script.onreadystatechange = () => {
+          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        }
+        script.onerror = reject
+        document.head.appendChild(script)
+      }),
+      getCSS: (url, id) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onload = link.onreadystatechange = () => {
+          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
+        }
+        link.onerror = reject
+        document.head.appendChild(link)
+      }),
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/aicoral.github.io/',
+  algolia: undefined,
+  localSearch: undefined,
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.12.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: 'Home',
+  isHighlightShrink: false,
+  isToc: false,
+  pageType: 'page'
+}</script><style>
+  /* === 全局重置 === */
+  body { background-color: #fff !important; background-image: none !important; color: #333 !important; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  #web_bg { background: #fff !important; }
+  
+  /* === 【核心】隐藏顶部导航栏 === */
+  #nav { display: none !important; }
+
+  /* === Banner 设置 === */
+  #page-header {
+    /* 稍微调高一点，因为没有导航栏遮挡了 */
+    height: 400px !important;
+    background-color: #f0f2f5;
+    background-image: url("https://images.unsplash.com/photo-1546026423-cc4642628d2b?q=80&w=2574") !important;
+    background-attachment: scroll !important;
+    background-position: center center !important;
+    background-size: cover !important;
+  }
+  /* 隐藏 Banner 上的文字 */
+  #page-header .site-info, #page-header .page-title, #site-title, #site-subtitle { display: none !important; }
+
+  /* === 内容区域 === */
+  .layout { max-width: 1000px !important; margin: 0 auto; padding: 30px 20px; width: 100% !important; }
+  #page { box-shadow: none !important; background: transparent !important; border: none !important; padding: 0 !important; }
+
+  /* === News Banner 样式 === */
+  .news-banner {
+    text-align: center;
+    font-size: 16px;
+    color: #333;
+    margin-top: 10px;
+    line-height: 2;
+  }
+  .news-banner a { color: #0066cc; text-decoration: underline; }
+  .news-banner a:hover { color: #003366; }
+
+  /* === 标题样式 === */
+  h2.section-title {
+    font-size: 24px;
+    color: #004080;
+    border-left: 5px solid #004080;
+    padding-left: 15px;
+    margin-bottom: 25px;
+    margin-top: 40px;
+    font-weight: 700;
+  }
+
+  /* === 卡片样式 === */
+  .lab-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 25px;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .lab-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    border-color: #b0c4de;
+  }
+  .card-tag {
+    background:#f0f7ff; padding:5px 10px; font-size:12px; color:#004080; display:inline-block; border-radius: 4px; font-weight: bold;
+  }
+  .card-link { display:block; margin-top:15px; font-weight:bold; color: #0066cc; }
+
+  /* === 隐藏底部footer === */
+  #footer { display: none !important; }
+  footer { display: none !important; }
+</style>
+<meta name="generator" content="Hexo 8.1.1"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/aicoral.github.io/img/butterfly-icon.png" onerror="this.onerror=null;this.src='/aicoral.github.io/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/aicoral.github.io/archives/"><div class="headline">文章</div><div class="length-num">0</div></a><a href="/aicoral.github.io/tags/"><div class="headline">标签</div><div class="length-num">0</div></a><a href="/aicoral.github.io/categories/"><div class="headline">分类</div><div class="length-num">0</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/aicoral.github.io/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/aicoral.github.io/projects/"><i class="fa-fw fas fa-microchip"></i><span> 科研项目</span></a></div><div class="menus_item"><a class="site-page" href="/aicoral.github.io/team/"><i class="fa-fw fas fa-users"></i><span> 团队成员</span></a></div><div class="menus_item"><a class="site-page" href="/aicoral.github.io/publications/"><i class="fa-fw fas fa-book"></i><span> 发表论文</span></a></div><div class="menus_item"><a class="site-page" href="/aicoral.github.io/about/"><i class="fa-fw fas fa-info-circle"></i><span> 关于我们</span></a></div><div class="menus_item"><a class="site-page" href="/aicoral.github.io/#top"><span> Home</span></a></div></div></div></div><div class="page type-index" id="body-wrap"><header class="not-home-page" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/aicoral.github.io/"><span class="site-name">AI Coral</span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/aicoral.github.io/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/aicoral.github.io/projects/"><i class="fa-fw fas fa-microchip"></i><span> 科研项目</span></a></div><div class="menus_item"><a class="site-page" href="/aicoral.github.io/team/"><i class="fa-fw fas fa-users"></i><span> 团队成员</span></a></div><div class="menus_item"><a class="site-page" href="/aicoral.github.io/publications/"><i class="fa-fw fas fa-book"></i><span> 发表论文</span></a></div><div class="menus_item"><a class="site-page" href="/aicoral.github.io/about/"><i class="fa-fw fas fa-info-circle"></i><span> 关于我们</span></a></div><div class="menus_item"><a class="site-page" href="/aicoral.github.io/#top"><span> Home</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="page-site-info"><h1 id="site-title">Home</h1></div></header><main class="layout hide-aside" id="content-inner"><div id="page"><div class="container" id="article-container"><!-- News Section -->
+<div id="news" class="news-banner">
+<p>
+📢📢📢 <strong>News:</strong> Our latest work <strong>CoralVQA</strong> is now released! A large-scale dataset for coral reef image understanding. <br>
+📢📢📢 <strong>News:</strong> Code and Dataset are available on <a href="https://huggingface.co/datasets/CoralReefData/CoralVQA/tree/main" target="_blank">HuggingFace</a>. <br>
+📢📢📢 <strong>News:</strong> <strong>CR-Cross</strong> accepted to ACM MM 2024 (cross-domain coral recognition with reject options). <br>
+📢📢📢 <strong>News:</strong> <strong>CORAL-Adapter</strong> code & prompts released for knowledge-enhanced VLMs on HSCR16K. <br>
+📢📢📢 <strong>News:</strong> <strong>DHDAN</strong> (dual-stream hierarchical network) preprint now available for Uncharted Seas coral classification. <br>
+</p>
+</div>
+
+<!-- Spacer -->
+<div style="height: 40px;"></div>
+
+<!-- Visual Collage -->
+<div class="full-width-container">
+  <div class="news-collage">
+    <div class="news-collage__grid">
+      <img class="news-collage__img" onclick="openModal(this)" src="/img/1.png" alt="Coral collage">
+      <img class="news-collage__img" onclick="openModal(this)" src="/img/coral_adapter.png" alt="Coral adapter overview">
+      <img class="news-collage__img" onclick="openModal(this)" src="/img/cr-cross.png" alt="Cross-domain coral recognition">
+      <img class="news-collage__img" onclick="openModal(this)" src="/img/dhdan.png" alt="Dense-to-sparse conversion">
+      <img class="news-collage__img" onclick="openModal(this)" src="/img/h.png" alt="Instruction-following segmentation">
+    </div>
+    <div class="news-collage__caption">Highlights from our coral AI projects</div>
+  </div>
+</div>
+
+<!-- Modal for image viewing -->
+<div id="modal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="modal-content">
+</div>
+
+<style>
+  .full-width-container {
+    width: calc(100% + 460px);
+    margin-left: -230px;
+    margin-right: -230px;
+    position: relative;
+  }
+
+  .news-collage {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 40px;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .news-collage__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 320px;
+    gap: 0;
+    width: 100%;
+    margin: 0;
+  }
+
+  .news-collage__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+  
+  .news-collage__img:hover {
+    transform: scale(1.02);
+    z-index: 1;
+  }
+
+  .news-collage__img:nth-child(1) {
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+  }
+
+  .news-collage__img:nth-child(2) {
+    grid-column: 3 / 4;
+    grid-row: 1 / 2;
+  }
+
+  .news-collage__img:nth-child(3) {
+    grid-column: 4 / 5;
+    grid-row: 1 / 2;
+  }
+
+  .news-collage__img:nth-child(4) {
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;
+  }
+
+  .news-collage__img:nth-child(5) {
+    grid-column: 4 / 5;
+    grid-row: 2 / 3;
+  }
+
+  .news-collage__caption {
+    font-size: 12px;
+    color: #666;
+    text-align: center;
+    margin-top: 14px;
+  }
+
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.9);
+    cursor: pointer;
+  }
+
+  .modal-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+  }
+
+  .close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  .close:hover {
+    color: #bbb;
+  }
+
+  .research-image-container {
+    width: calc(100% + 200px);
+    margin-left: -100px;
+    margin-right: -100px;
+    position: relative;
+    box-sizing: border-box;
+    padding: 0;
+  }
+
+  .research-image-container img {
+    width: 100%;
+    display: block;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  .research-image-container p {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    margin-top: 15px;
+  }
+
+  .full-width-content {
+    width: calc(100% + 200px);
+    margin-left: -100px;
+    margin-right: -100px;
+    position: relative;
+    box-sizing: border-box;
+    padding: 0;
+  }
+
+  .full-width-content h2,
+  .full-width-content h3,
+  .full-width-content p {
+    width: 100%;
+    box-sizing: border-box;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .full-width-hr {
+    width: calc(100% + 200px);
+    margin-left: -100px;
+    margin-right: -100px;
+  }
+
+  .full-width-hr hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid #ccc;
+  }
+
+  @media (max-width: 900px) {
+    .research-image-container,
+    .full-width-content {
+      width: 100%;
+      margin-left: 0;
+      margin-right: 0;
+    }
+    .full-width-hr {
+      width: 100%;
+      margin-left: 0;
+      margin-right: 0;
+    }
+  }
+</style>
+
+<script>
+  function openModal(img) {
+    var modal = document.getElementById("modal");
+    var modalContent = document.getElementById("modal-content");
+    modal.style.display = "block";
+    modalContent.src = img.src;
+  }
+
+  var span = document.getElementsByClassName("close")[0];
+  span.onclick = function() {
+    var modal = document.getElementById("modal");
+    modal.style.display = "none";
+  }
+
+  window.onclick = function(event) {
+    var modal = document.getElementById("modal");
+    if (event.target == modal) {
+      modal.style.display = "none";
+    }
+  }
+</script>
+
+<!-- Introduction -->
+<div id="about"></div>
+<div class="full-width-content">
+<h2 class="section-title">Introduction</h2>
+
+<p style="line-height: 1.8; color: #333; margin-top: 0; font-size: 16px;">
+<strong>AI Coral Group</strong> advances computer vision and multimodal learning for coral reef science. We build large-scale datasets (e.g., CoralVQA), instruction-following segmentation models (CoralSCOP), and domain-adaptive recognizers to turn lab-grade models into tools that work in the ocean.
+</p>
+<p style="line-height: 1.8; color: #333; font-size: 16px; margin-bottom: 10px;">
+Current focus: coral health assessment with robust perception, sparse-to-dense annotation pipelines that cut labeling cost, and knowledge-enhanced vision-language systems that help marine experts monitor reefs efficiently and accurately.
+</p>
+</div>
+
+<div class="full-width-hr"><hr></div>
+
+<!-- Research Highlights -->
+<div id="projects"></div>
+<div class="full-width-content">
+<h2 class="section-title">Research Highlights</h2>
+</div>
+
+<div style="margin-top: 40px;">
+
+<!-- ============================================ -->
+<!-- Work 1: CoralVQA -->
+<!-- ============================================ -->
+<div style="margin-bottom: 60px;">
+<div class="full-width-content" style="margin-bottom: 20px;">
+<h3 style="margin-top:0; color:#004080; font-size: 22px; margin-bottom: 8px;">CoralVQA: A Large-Scale Visual Question Answering Dataset for Coral Reef Image Understanding</h3>
+<div style="display: flex; gap: 15px; flex-wrap: wrap; align-items: center; margin-bottom: 20px;">
+<span style="background: #004080; color: white; padding: 4px 12px; border-radius: 4px; font-size: 13px;">arXiv 2025</span>
+<a href="https://arxiv.org/abs/2507.10449v2" target="_blank" style="color:#0066cc; text-decoration: none; font-size: 14px;">📄 Paper</a>
+<a href="https://huggingface.co/datasets/CoralReefData/CoralVQA/tree/main" target="_blank" style="color:#0066cc; text-decoration: none; font-size: 14px;">💾 Dataset & Code</a>
+</div>
+</div>
+
+<div class="full-width-content">
+<p style="font-size:15px; color:#444; line-height: 1.8; margin-bottom: 30px;">
+CoralVQA is the first large-scale Visual Question Answering (VQA) dataset for coral reef image understanding. It contains <strong>12,805 real-world coral images</strong> from 67 coral genera collected across 3 major oceans, along with <strong>277,653 high-quality question-answer pairs</strong>. The dataset covers 16 dimensions of coral understanding, from basic visual attributes to complex ecological and health-related questions.
+</p>
+</div>
+
+<div class="research-image-container" style="margin-bottom: 40px;">
+<img src="/img/coralvqa_fig1.png" alt="CoralVQA Example Q&A" style="width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+<p style="font-size: 14px; color: #666; line-height: 1.6; margin: 0;">Example question-answer pairs across 16 dimensions. Basic visual attributes are denoted by light blue boxes, while ecological and health-related attributes are indicated by pink boxes.</p>
+</div>
+
+<div class="research-image-container" style="margin-bottom: 40px;">
+<img src="/img/coralvqa_fig2.png" alt="CoralVQA Pipeline" style="width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+<p style="font-size: 14px; color: #666; line-height: 1.6; margin: 0;">Our dataset construction pipeline consists of three main stages: image collection from diverse geographical locations, expert annotation by marine biologists, and semi-automatic question generation covering 16 dimensions with expert validation.</p>
+</div>
+
+<div class="research-image-container" style="margin-bottom: 40px;">
+<img src="/img/coralvqa_fig3.png" alt="CoralVQA Dataset Statistics" style="width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+<p style="font-size: 14px; color: #666; line-height: 1.6; margin: 0;">Dataset statistics showing the distribution of coral genera across different families and the word length distribution of questions, demonstrating the diversity and complexity of the dataset.</p>
+</div>
+
+<div class="research-image-container" style="margin-bottom: 40px;">
+<img src="/img/coralvqa_fig4.png" alt="CoralVQA Question Distribution" style="width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+<p style="font-size: 14px; color: #666; line-height: 1.6; margin: 0;">Distribution of two question groups: basic visual attributes (blue) and ecological/health-related attributes (pink), ensuring balanced coverage of fundamental recognition skills and advanced ecological understanding.</p>
+</div>
+
+<div class="research-image-container" style="margin-bottom: 40px;">
+<img src="/img/coralvqa_fig5.png" alt="CoralVQA Visualization Results" style="width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+<p style="font-size: 14px; color: #666; line-height: 1.6; margin: 0;">Visualization results comparing model predictions (hollow circles) with ground truth annotations (solid circles), demonstrating high alignment in localizing and understanding coral features.</p>
+</div>
+</div>
+
+<!-- ============================================ -->
+<!-- Work 2: CR-Cross -->
+<!-- ============================================ -->
+<div style="margin-bottom: 60px;">
+<div class="full-width-content" style="margin-bottom: 20px;">
+<h3 style="margin-top:0; color:#004080; font-size: 22px; margin-bottom: 8px;">CR-Cross: Cross-Domain Coral Recognition with Reject Options for Coral Conservation</h3>
+<div style="display: flex; gap: 15px; flex-wrap: wrap; align-items: center; margin-bottom: 20px;">
+<span style="background: #004080; color: white; padding: 4px 12px; border-radius: 4px; font-size: 13px;">ACM MM 2024</span>
+<a href="https://dl.acm.org/doi/10.1145/3674829.3675089" target="_blank" style="color:#0066cc; text-decoration: none; font-size: 14px;">📄 Paper</a>
+</div>
+</div>
+
+<div class="full-width-content">
+<p style="font-size:15px; color:#444; line-height: 1.8; margin-bottom: 30px;">
+We propose CR-Cross, a cross-domain recognition framework with reject options for coral conservation. It addresses the challenge of <strong>long-tailed distribution</strong> in coral classification across different geographical regions. The framework transfers knowledge from well-annotated source domains to data-scarce target domains, and incorporates a reject option mechanism to identify uncertain cases for expert review.
+</p>
+</div>
+
+<div class="research-image-container" style="margin-bottom: 40px;">
+<img src="/img/crcross_fig1.png" alt="CR-Cross Framework" style="width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+<p style="font-size: 14px; color: #666; line-height: 1.6; margin: 0;">Framework of CR-Cross. CR-Cross is composed of four components: a feature extractor, a feature fusion model, a transfer network model, and the reject rule. The core idea is to utilize the texture features, structure features, marginal distribution alignment, and the reject rule to improve the cross-domain coral recognition performance.</p>
+</div>
+
+<div class="research-image-container" style="margin-bottom: 40px;">
+<img src="/img/crcross_fig2.png" alt="CR-Cross t-SNE Visualization" style="width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+<p style="font-size: 14px; color: #666; line-height: 1.6; margin: 0;">The t-SNE visualization of features generated by ResNet50, ResNet101, DAN, DANN, MDD, and Ours from different marine regions. Red and blue dots represent the source domain and the target domain, respectively.</p>
+</div>
+</div>
+
+<!-- ============================================ -->
+<!-- Work 3: Knowledge-Enhanced VLMs -->
+<!-- ============================================ -->
+<div style="margin-bottom: 60px;">
+<div class="full-width-content" style="margin-bottom: 20px;">
+<h3 style="margin-top:0; color:#004080; font-size: 22px; margin-bottom: 8px;">Enhancing Vision-Language Models with Morphological and Taxonomic Knowledge: Towards Coral Recognition for Ocean Health</h3>
+<div style="display: flex; gap: 15px; flex-wrap: wrap; align-items: center; margin-bottom: 20px;">
+<span style="background: #004080; color: white; padding: 4px 12px; border-radius: 4px; font-size: 13px;">arXiv 2024</span>
+<a href="https://arxiv.org/abs/2404.15182" target="_blank" style="color:#0066cc; text-decoration: none; font-size: 14px;">📄 Paper</a>
+</div>
+</div>
+
+<div class="full-width-content">
+<p style="font-size:15px; color:#444; line-height: 1.8; margin-bottom: 30px;">
+We present a knowledge-enhanced vision-language model (VLM) framework that integrates <strong>morphological and taxonomic knowledge graphs</strong> to improve coral recognition, particularly for rare coral species. The framework constructs a comprehensive knowledge graph capturing morphological features and taxonomic relationships, which is integrated into the VLM through a novel attention mechanism. This enables the model to achieve up to 35% accuracy gain in zero-shot performance on rare coral species compared to baseline VLMs.
+</p>
+</div>
+
+<div class="research-image-container" style="margin-bottom: 40px;">
+<img src="/img/vlm_fig1.png" alt="CLIP Confidence Scores" style="width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+<p style="font-size: 14px; color: #666; line-height: 1.6; margin: 0;">Histograms of confidence scores from zero-shot predictions of CLIP on datasets Caltech101 and HSCR16K. While CLIP is confident for online images in Caltech101 (left), its performances are far from satisfying for classifying coral images (right).</p>
+</div>
+
+<div class="research-image-container" style="margin-bottom: 40px;">
+<img src="/img/vlm_fig2.png" alt="Coral Classification Challenges" style="width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+<p style="font-size: 14px; color: #666; line-height: 1.6; margin: 0;">Case 1: Montipora Patula (a) and Montipora Capitata (b) exhibit noticeable differences in texture details. But CLIP's text prompt templates fail to describe them. Case 2: Colpophyllia Natans (c) and Diploria Labyrin. (d) have similar morphological features, the taxonomic information (from Genus to Family) can help distinguish them.</p>
+</div>
+
+<div class="research-image-container" style="margin-bottom: 40px;">
+<img src="/img/vlm_fig3.png" alt="HSCR16K Treemap" style="width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+<p style="font-size: 14px; color: #666; line-height: 1.6; margin: 0;">Treemap of HSCR16K. Different colors show the different stony coral families. Nested boxes of the same color represent family, genus, and species, respectively. The size of the boxes reflects the relative number of images.</p>
+</div>
+
+<div class="research-image-container" style="margin-bottom: 40px;">
+<img src="/img/vlm_fig4.png" alt="CORAL-Adapter Architecture" style="width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+<p style="font-size: 14px; color: #666; line-height: 1.6; margin: 0;">The architecture of CORAL-Adapter, which integrates two complementary kinds of coral-specific knowledge (biological taxonomy and coral morphology) with general knowledge learned by CLIP.</p>
+</div>
+
+<div class="research-image-container" style="margin-bottom: 40px;">
+<img src="/img/vlm_fig5.png" alt="Grad-CAM Visualizations" style="width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+<p style="font-size: 14px; color: #666; line-height: 1.6; margin: 0;">Grad-CAM visualizations on HSCR16K dataset for Zero-shot CLIP, Zero-shot CLIP with coral-customized prompt, and CORAL-Adapter.</p>
+</div>
+</div>
+
+</div>
+
+<!-- ============================================ -->
+<!-- Work 4: Dual-Stream Hierarchical Neural Networks -->
+<!-- ============================================ -->
+<div style="margin-bottom: 60px;">
+<div class="full-width-content" style="margin-bottom: 20px;">
+<h3 style="margin-top:0; color:#004080; font-size: 22px; margin-bottom: 8px;">Cross-Domain Coral Image Classification Using Dual-Stream Hierarchical Neural Networks</h3>
+<div style="display: flex; gap: 15px; flex-wrap: wrap; align-items: center; margin-bottom: 20px;">
+<span style="background: #004080; color: white; padding: 4px 12px; border-radius: 4px; font-size: 13px;">Research 2024</span>
+<a href="https://www.researchgate.net/publication/380770105_Cross-Domain_Coral_Image_Classification_Using_Dual-Stream_Hierarchical_Neural_Networks" target="_blank" style="color:#0066cc; text-decoration: none; font-size: 14px;">📄 Paper</a>
+</div>
+</div>
+
+<div class="full-width-content">
+<p style="font-size:15px; color:#444; line-height: 1.8; margin-bottom: 30px;">
+We present a Dual-Stream Hierarchical Discriminative Attention Network (DHDAN) for cross-domain coral image classification. The method leverages texture-aware and structure-aware streams with hierarchical attention to handle distribution shifts between different regions and datasets (e.g., PHL vs TWN, MLC2008 vs MLC2009), improving robustness on the Uncharted Seas.
+</p>
+</div>
+
+<div class="research-image-container" style="margin-bottom: 40px;">
+<img src="/img/dhdan_fig1.png" alt="PHL vs TWN Differences" style="width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+<p style="font-size: 14px; color: #666; line-height: 1.6; margin: 0;">The differences between PHL and TWN.</p>
+</div>
+
+<div class="research-image-container" style="margin-bottom: 40px;">
+<img src="/img/dhdan_fig2.png" alt="MLC2008 vs MLC2009 Differences" style="width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+<p style="font-size: 14px; color: #666; line-height: 1.6; margin: 0;">The differences between MLC2008 and MLC2009.</p>
+</div>
+
+<div class="research-image-container" style="margin-bottom: 40px;">
+<img src="/img/dhdan_fig3.png" alt="DHDAN Framework" style="width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+<p style="font-size: 14px; color: #666; line-height: 1.6; margin: 0;">Framework of DHDAN. It utilizes multi-layer discriminative local texture information and global structure representations to improve classification performance on Uncharted Seas coral data.</p>
+</div>
+
+<div class="research-image-container" style="margin-bottom: 40px;">
+<img src="/img/dhdan_fig4.png" alt="Attention Maps Texture and Structure" style="width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+<p style="font-size: 14px; color: #666; line-height: 1.6; margin: 0;">Attention map of texture feature and structure feature from four classes: urchin, brain coral, branching coral, and favid coral.</p>
+</div>
+</div>
+
+</div>
+
+<hr>
+<!-- Acknowledgement -->
+<div class="full-width-content" style="margin-top: 60px; margin-bottom: 40px;">
+<h2 class="section-title">Acknowledgement</h2>
+<p style="font-size: 15px; color: #444; line-height: 1.8;">
+We sincerely thank all collaborators and contributors who have supported this research. Special thanks to the marine biologists and domain experts who provided valuable annotations and feedback throughout the project.
+</p>
+<p style="font-size: 13px; color: #999; line-height: 1.6; margin-top: 15px; font-style: italic;">
+Banner image by Q.U.I on Unsplash.
+</p>
+</div>
+</div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/aicoral.github.io/js/utils.js?v=5.5.2"></script><script src="/aicoral.github.io/js/main.js?v=5.5.2"></script><div class="js-pjax"></div><script async data-pjax src="/aicoral.github.io/"></script></div></body></html>

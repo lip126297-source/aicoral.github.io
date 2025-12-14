@@ -1,0 +1,21 @@
+/* 将 .card 替换为你实际的卡片类名，如 .card-widget */
+.card-widget, .recent-post-item {
+    /* 核心代码：内阴影 */
+    box-shadow: inset 0 0 20px rgba(64, 158, 255, 0.2), /* 内部淡蓝光晕 */
+                0 4px 10px rgba(0, 0, 0, 0.05);      /* 保持原有的底部投影立体感 */
+    
+    border: 1px solid rgba(64, 158, 255, 0.3); /* 稍微加一点点蓝色的边框 */
+    background: #fff;
+    transition: all 0.3s;
+}
+
+/* 鼠标悬停时加深效果 */
+.card-widget:hover, .recent-post-item:hover {
+    box-shadow: inset 0 0 30px rgba(64, 158, 255, 0.4),
+                0 8px 20px rgba(64, 158, 255, 0.15);
+}
+
+/* 隐藏底部蓝色footer */
+#footer {
+    display: none !important;
+}
